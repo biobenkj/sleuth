@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "triton-sleuth"
-version = "0.0.1"
+version = "0.0.2"
 description = "A diagnostic toolkit for Triton GPU kernel development"
 readme = "README.md"
 license = "MIT"
